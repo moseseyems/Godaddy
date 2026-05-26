@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F404","\u002F[market]\u002F[plid]\u002F[currency]\u002F[pageHash]\u002F[hcsExperimentsHash]\u002Fstatic\u002F[...slug]","\u002Fstatic\u002F[pageId]\u002F[...slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
